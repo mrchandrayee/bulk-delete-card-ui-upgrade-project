@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bulk Delete Card UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>BULK DELETE CARD<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo">
+    <h2>BASIC DELETE UI</h2>
+    <div class="delete-panel basic-panel" data-version="basic">
+      <div class="card-grid basic-grid" id="basicGrid" aria-label="Basic categories">
+        <label class="delete-card basic-card">
+          <input type="checkbox" value="Documents" data-count="12">
+          <span class="check"></span><span class="item-icon blue"><svg viewBox="0 0 24 24"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H10l2 2h7.5A1.5 1.5 0 0 1 21 7.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></svg></span>
+          <strong>Documents</strong><small>12 items</small>
+        </label>
+        <label class="delete-card basic-card">
+          <input type="checkbox" value="Photos" data-count="24">
+          <span class="check"></span><span class="item-icon green"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 3-4 5 6"/></svg></span>
+          <strong>Photos</strong><small>24 items</small>
+        </label>
+        <label class="delete-card basic-card">
+          <input type="checkbox" value="Videos" data-count="8">
+          <span class="check"></span><span class="item-icon red"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg></span>
+          <strong>Videos</strong><small>8 items</small>
+        </label>
+        <label class="delete-card basic-card">
+          <input type="checkbox" value="Music" data-count="18">
+          <span class="check"></span><span class="item-icon purple"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>
+          <strong>Music</strong><small>18 items</small>
+        </label>
+        <label class="delete-card basic-card">
+          <input type="checkbox" value="Files" data-count="15">
+          <span class="check"></span><span class="item-icon amber"><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v6h5M9 14h7m-7 3h7"/></svg></span>
+          <strong>Files</strong><small>15 items</small>
+        </label>
+        <label class="delete-card basic-card">
+          <input type="checkbox" value="Archive" data-count="5">
+          <span class="check"></span><span class="item-icon slate"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM3 4h18v3H3zM12 10v7m-3-3 3 3 3-3"/></svg></span>
+          <strong>Archive</strong><small>5 items</small>
+        </label>
+      </div>
+      <button class="delete-button basic-delete" disabled data-delete="basic"><span>▤</span> Delete Selected</button>
+      <p class="status basic-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM DELETE UI</h2>
+    <div class="delete-panel premium-panel" data-version="premium">
+      <div class="card-grid premium-grid" id="premiumGrid" aria-label="Premium categories">
+        <label class="delete-card premium-card">
+          <input type="checkbox" value="Documents" data-count="12"><span class="check"></span>
+          <span class="item-icon blue"><svg viewBox="0 0 24 24"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H10l2 2h7.5A1.5 1.5 0 0 1 21 7.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></svg></span><strong>Documents</strong><small>12 items</small>
+        </label>
+        <label class="delete-card premium-card">
+          <input type="checkbox" value="Photos" data-count="24"><span class="check"></span>
+          <span class="item-icon green"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 3-4 5 6"/></svg></span><strong>Photos</strong><small>24 items</small>
+        </label>
+        <label class="delete-card premium-card">
+          <input type="checkbox" value="Videos" data-count="8"><span class="check"></span>
+          <span class="item-icon red"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg></span><strong>Videos</strong><small>8 items</small>
+        </label>
+        <label class="delete-card premium-card">
+          <input type="checkbox" value="Music" data-count="18"><span class="check"></span>
+          <span class="item-icon purple"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span><strong>Music</strong><small>18 items</small>
+        </label>
+        <label class="delete-card premium-card">
+          <input type="checkbox" value="Files" data-count="15"><span class="check"></span>
+          <span class="item-icon amber"><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v6h5M9 14h7m-7 3h7"/></svg></span><strong>Files</strong><small>15 items</small>
+        </label>
+        <label class="delete-card premium-card">
+          <input type="checkbox" value="Archive" data-count="5"><span class="check"></span>
+          <span class="item-icon slate"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM3 4h18v3H3zM12 10v7m-3-3 3 3 3-3"/></svg></span><strong>Archive</strong><small>5 items</small>
+        </label>
+      </div>
+      <button class="premium-delete-bar" disabled data-delete="premium">
+        <span class="trash-circle"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13M10 10v7m4-7v7"/></svg></span>
+        <span class="delete-copy"><strong>Delete <b class="count">0</b> Items</strong><small>Move selected items to trash</small></span>
+        <span class="progress-circle"><span>0%</span></span>
+      </button>
+      <p class="status premium-status" aria-live="polite"></p>
+      <div class="empty-state" hidden>
+        <span class="empty-icon">▧</span><strong>All Items Deleted</strong><p>Your selected items have been moved to trash.</p>
+        <button class="restore-demo">Restore Demo Items</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="code-grid" aria-label="Readable source code from video">
+    <div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;div class="card-grid premium-grid"&gt;
+  &lt;article class="delete-card premium-card"&gt;
+    &lt;label class="check"&gt;
+      &lt;input type="checkbox"&gt;
+    &lt;/label&gt;
+  &lt;/article&gt;
+  &lt;!-- More article cards --&gt;
+&lt;/div&gt;
+&lt;button class="premium-delete-bar"&gt;
+  &lt;div class="trash-circle"&gt;&lt;/div&gt;
+  &lt;div class="delete-copy"&gt;
+    &lt;strong&gt;
+      Delete &lt;b class="count"&gt;0&lt;/b&gt; Items
+    &lt;/strong&gt;
+    &lt;small&gt;Move selected items to trash&lt;/small&gt;
+  &lt;/div&gt;
+  &lt;div class="progress-circle"&gt;&lt;/div&gt;
+&lt;/button&gt;</code></pre></div>
+    <div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-card:has(input:checked)</em> {
+  transform: translateY(-3px);
+  border-color: #9c70ee;
+  background: linear-gradient(105deg,
+    #6631ed, #8b48ee14);
+  box-shadow:
+    0 12px 28px rgba(113, 56, 237, .13),
+    0 0 0 2px rgba(113, 56, 237, .06);
+}
+<em>.premium-delete-bar</em> {
+  background: linear-gradient(105deg,
+    #6631ed, #8b48ee);
+}</code></pre></div>
+    <div class="code-window js-code"><div class="window-head"><i></i><i></i><i></i><b>JavaScript</b></div><pre><code>const selected = grid.querySelectorAll("input:checked");
+const count = selected.length;
+deleteButton.disabled = count === 0;
+deleteButton.querySelector(".count").textContent = count;
+deleteButton.addEventListener("click", () =&gt; {
+  selected.forEach(input =&gt; input.closest(".delete-card").remove());
+  updateEmptyState();
+});</code></pre></div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
